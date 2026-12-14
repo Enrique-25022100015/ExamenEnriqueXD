@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarga de Archivo</title>
+    <style>
+        body {
+            background-color: #1e293b; 
+            color: #ffffff;            
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .boton {
+            background-color: #3b82f6; 
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+        .boton:hover {
+            background-color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Nombre: Luis Enrique Pérez Cabeza</h1>
+    <h2>Matrícula: 25022100015 </h2>
+
+    <!-- Este enlace descarga el archivo directamente -->
+    <a href="server.js" download="server.js" class="boton">Descargar server.js</a>
+
+</body>
+</html>
